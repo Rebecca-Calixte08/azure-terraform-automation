@@ -1,0 +1,13 @@
+location                = "East US"
+resource_group_name     = "rg-cloud-automation-dev"
+vnet_name               = "vnet-cloud-automation-dev"
+vnet_address_space      = ["10.0.0.0/16"]
+subnet_name             = "snet-application"
+subnet_address_prefixes = ["10.0.1.0/24"]
+environment             = "dev"
+
+tags = {
+  Project   = "Cloud Automation"
+  ManagedBy = "Terraform"
+  Owner     = "Cloud Engineering"
+}
