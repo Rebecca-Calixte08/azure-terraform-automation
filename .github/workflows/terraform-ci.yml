@@ -34,3 +34,23 @@ jobs:
 
       - name: Terraform Validate
         run: terraform validate
+
+  security-scanning:
+    name: Infrastructure Security Scan
+    runs-on: ubuntu-latest
+    needs: terraform-validation
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Checkov
+        run: pip install checkov==3.2.524
+
+      - name: Run Checkov Security Scan
+        run: checkov --directory . --framework terraform
