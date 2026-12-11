@@ -66,3 +66,27 @@ been deployed.
 Rebecca Calixte
 Cloud Infrastructure & DevSecOps Engineer
 AWS Certified Solutions Architect - Professional
+
+## DevSecOps Security Integration
+
+Checkov is integrated into the GitHub Actions CI
+pipeline to automatically scan Terraform
+configurations for security misconfigurations.
+
+The security scanning stage includes:
+
+- Automated Infrastructure as Code security scanning
+- Detection of cloud security misconfigurations
+- Pre-deployment security validation
+- Pipeline failure enforcement for failed security checks
+
+## Pipeline Results
+
+- Terraform formatting: Passed
+- Terraform initialization: Passed
+- Terraform validation: Passed
+- Checkov security scanning job: Passed
+
+This project demonstrates a security-first approach
+to infrastructure automation without deploying
+live Azure resources.
